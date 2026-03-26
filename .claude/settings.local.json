@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(command -v npm)",
+      "Bash(where npm:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(where node:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173)",
+      "Bash(npm install:*)",
+      "Bash(del \"C:\\\\Users\\\\dc060\\\\ChiangPortfolio\\\\src\\\\components\\\\BubbleEffect.jsx\")",
+      "Bash(dir C:Usersdc060Downloads)",
+      "Bash(node -e \":*)",
+      "Bash(npx tsc:*)",
+      "Bash(node --input-type=module --eval \":*)",
+      "Bash(.jpeg)",
+      "Bash(.png)",
+      "Bash(.webp \")",
+      "Bash(powershell -Command \"Get-ChildItem ''C:\\\\Users\\\\dc060\\\\Downloads'' -Filter ''*.jpg'' | Sort-Object LastWriteTime -Descending | Select-Object -First 20 Name, LastWriteTime\")",
+      "Bash(powershell -Command \"Get-ChildItem ''C:\\\\Users\\\\dc060\\\\Downloads'' -Filter ''*.png'' | Sort-Object LastWriteTime -Descending | Select-Object -First 10 Name, LastWriteTime\")",
+      "Bash(powershell -Command \"Get-ChildItem ''C:\\\\Users\\\\dc060\\\\Pictures'' -Recurse -Filter ''*.jpg'' | Sort-Object LastWriteTime -Descending | Select-Object -First 10 Name, LastWriteTime\")",
+      "Bash(powershell -Command \"Get-ChildItem ''C:\\\\Users\\\\dc060\\\\ChiangPortfolio\\\\public'' | ForEach-Object { $_Name }\")",
+      "Bash(powershell -Command \"Get-ChildItem -Path ''C:\\\\Users\\\\dc060'' -Recurse -Include ''*.jpg'',''*.jpeg'' -ErrorAction SilentlyContinue | Where-Object { $_Length -gt 500KB -and $_LastWriteTime -gt ''2026-03-01'' } | Sort-Object LastWriteTime -Descending | Select-Object -First 20 FullName, LastWriteTime, Length\")",
+      "Bash(cmd /c \"dir /s /b /a-d C:\\\\Users\\\\dc060\\\\AppData\\\\Local\\\\Temp\\\\*.jpg C:\\\\Users\\\\dc060\\\\AppData\\\\Local\\\\Temp\\\\*.jpeg 2>nul | head -20\")",
+      "Bash(cmd /c \"dir /s /b C:\\\\Users\\\\dc060\\\\Pictures 2>nul | findstr /i .jpg | head -15\")"
+    ]
+  }
+}
